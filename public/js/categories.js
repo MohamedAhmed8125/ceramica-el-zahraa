@@ -18,7 +18,7 @@ const CATEGORIES = [
 
   { id: 'mixers', ar: 'خلاطات وأنظمة دفن', en: 'Mixers & concealed systems', cols: [
     { ar: 'خلاطات الحمام', en: 'Bathroom mixers', items: [
-      ['خلاطات بانيو', 'Bath mixers'], ['خلاطات حوض', 'Basin mixers'], ['خلاطات دش', 'Shower mixers']] },
+      ['خلاطات بانيو', 'Bath mixers'], ['خلاطات حوض', 'Basin mixers'], ['خلاط شطاف', 'Bidet mixer']] },
     { ar: 'أنظمة الدفن والشاور', en: 'Concealed & shower systems', items: [
       ['شاور بانل', 'Shower panel'], ['شاور سيستم', 'Shower system'], ['أنظمة دفن', 'Concealed systems'],
       ['خزانات دفن', 'Concealed cisterns'], ['طاسات دش', 'Shower heads'] ] },

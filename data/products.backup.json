@@ -1,0 +1,578 @@
+[
+  {
+    "id": "p-3c262417",
+    "cat": "mixers",
+    "sub": "basin-mixers",
+    "brand": "ايديال ستاندرد",
+    "type": "item",
+    "name": {
+      "ar": "B7833AA - خلاط حوض ايديال ستاندرد يوروستورم، سيلفر",
+      "en": "B7833AA - خلاط حوض ايديال ستاندرد يوروستورم، سيلفر"
+    },
+    "price": 3665,
+    "old": 4470,
+    "stock": 5,
+    "active": true,
+    "images": [
+      "/uploads/products/64da7af4-9059-4d42-883c-b11d41b5c792.jpg"
+    ],
+    "tone": "#d9cbb4",
+    "createdAt": "2026-11-11T12:11:08.197Z",
+    "brandEn": "Ideal Standard"
+  },
+  {
+    "id": "p-341b1591",
+    "cat": "ceramic",
+    "sub": "gawhara-floors",
+    "brand": "الجوهرة",
+    "type": "tile",
+    "name": {
+      "ar": "بورسلين ارضيات الجوهرة أرورا انتراسيد 60*120 سم فرز تاني",
+      "en": "بورسلين ارضيات الجوهرة أرورا انتراسيد 60*120 سم فرز تاني"
+    },
+    "price": 532,
+    "old": 619,
+    "stock": 300,
+    "active": true,
+    "tile": {
+      "size": "120×60",
+      "finish": {
+        "ar": "مطفي",
+        "en": "Matte"
+      },
+      "perBox": 1.44,
+      "pcs": 2
+    },
+    "use": "floor",
+    "images": [
+      "/uploads/products/e8361f50-5e8f-480e-b933-36909a2cc371.jpg"
+    ],
+    "tone": "#b7aa94",
+    "createdAt": "2026-11-11T12:19:25.017Z"
+  },
+  {
+    "id": "p-ff3ad36e",
+    "cat": "mixers",
+    "sub": "basin-mixers",
+    "brand": "ايديال ستاندرد",
+    "type": "item",
+    "name": {
+      "ar": "G1215AA - خلاط حوض ايديال ستاندرد سيرافيت، سيلفر",
+      "en": "G1215AA - خلاط حوض ايديال ستاندرد سيرافيت، سيلفر"
+    },
+    "price": 3299,
+    "old": 4030,
+    "stock": 6,
+    "active": true,
+    "images": [
+      "/uploads/products/aedb56c6-3c01-4867-8d1c-0971ea982c3b.jpg"
+    ],
+    "tone": "#a9a39a",
+    "createdAt": "2026-11-16T10:44:18.765Z",
+    "brandEn": "Ideal Standard"
+  },
+  {
+    "id": "p-c2d0bab4",
+    "cat": "mixers",
+    "sub": "basin-mixers",
+    "brand": "ايديال ستاندرد",
+    "type": "item",
+    "name": {
+      "ar": "BC947AA - خلاط حوض ايديال ستاندرد ستريم، سيلفر",
+      "en": "BC947AA - Ideal Standard Stream basin mixer, silver"
+    },
+    "price": 2680,
+    "old": 3270,
+    "stock": 72,
+    "active": true,
+    "images": [
+      "/uploads/products/ce51d805-3bad-435e-b810-12d62d07d1ce.jpg"
+    ],
+    "tone": "#b7aa94",
+    "createdAt": "2026-11-16T10:47:59.249Z",
+    "brandEn": "Ideal Standard"
+  },
+  {
+    "id": "p-a1c6d3a7",
+    "cat": "mixers",
+    "sub": "basin-mixers",
+    "brand": "ايديال ستاندرد",
+    "type": "item",
+    "name": {
+      "ar": "خلاط حوض شجره ايديال ستاندرد ستريم، سيلفر - BC980AA",
+      "en": "Ideal Standard Stream Basin Mixer, Silver - BC980AA"
+    },
+    "price": 3540,
+    "old": 4320,
+    "stock": 15,
+    "active": true,
+    "images": [
+      "/uploads/products/4c02b678-e0a4-4e29-b38f-cd05e2707064.jpg"
+    ],
+    "tone": "#cdbfa8",
+    "createdAt": "2026-11-16T11:06:30.344Z",
+    "brandEn": "Ideal Standard"
+  },
+  {
+    "id": "p-1bca4694",
+    "cat": "mixers",
+    "sub": "basin-mixers",
+    "brand": "ايديال ستاندرد",
+    "type": "item",
+    "name": {
+      "ar": "خلاط حوض ايديال ستاندرد سليم لاين، سيلفر - B8577AA",
+      "en": "Ideal Standard Slimline Basin Mixer, Silver - B8577AA"
+    },
+    "price": 2899,
+    "old": 3540,
+    "stock": 14,
+    "active": true,
+    "images": [
+      "/uploads/products/366bb8a2-ea68-40d1-b281-80ee259af84f.jpg"
+    ],
+    "tone": "#b7aa94",
+    "createdAt": "2026-11-16T11:48:05.942Z",
+    "brandEn": "Ideal Standard"
+  },
+  {
+    "id": "p-bedd13cb",
+    "cat": "mixers",
+    "sub": "basin-mixers",
+    "brand": "ايديال ستاندرد",
+    "type": "item",
+    "name": {
+      "ar": "خلاط حوض ايديال ستاندرد نيوسيرافليكس جراند، سيلفر - 1713",
+      "en": "Ideal Standard Ceraflex Grand Basin Mixer, Silver - 1713"
+    },
+    "price": 3460,
+    "old": 4220,
+    "stock": 21,
+    "active": true,
+    "images": [
+      "/uploads/products/895ade48-a00e-4dfa-bd75-8d3bd7f23bfc.jpg"
+    ],
+    "tone": "#e4dccf",
+    "createdAt": "2026-11-16T11:50:08.553Z",
+    "brandEn": "Ideal Standard"
+  },
+  {
+    "id": "p-e0e2cb69",
+    "cat": "mixers",
+    "sub": "basin-mixers",
+    "brand": "ايديال ستاندرد",
+    "type": "item",
+    "name": {
+      "ar": "BC953 خلاط حوض نيو سيرافليكس من ايديال ستاندرد",
+      "en": "BC953 Ideal Standard Ceraflex Basin Mixer"
+    },
+    "price": 4799,
+    "old": 5880,
+    "stock": 8,
+    "active": true,
+    "images": [
+      "/uploads/products/18c996fa-0785-49d8-9c60-8a1dbf62583f.webp"
+    ],
+    "tone": "#c2b8a6",
+    "createdAt": "2026-11-16T13:41:37.227Z",
+    "brandEn": "Ideal Standard"
+  },
+  {
+    "id": "p-9e3a2752",
+    "cat": "mixers",
+    "sub": "basin-mixers",
+    "brand": "ايديال ستاندرد",
+    "type": "item",
+    "name": {
+      "ar": "خلاط حوض عالي ايديال ستاندرد يوروستورم B7835AA كروم",
+      "en": "Ideal Standard Eurostorm High Basin Mixer, Chrome, B7835AA"
+    },
+    "price": 5930,
+    "old": 7240,
+    "stock": 0,
+    "active": true,
+    "images": [
+      "/uploads/products/4cec3f5f-6fc2-4561-87c6-bbf32ca26747.webp"
+    ],
+    "tone": "#a9a39a",
+    "createdAt": "2026-11-16T13:53:14.349Z",
+    "brandEn": "Ideal Standard"
+  },
+  {
+    "id": "p-7e8f1fc6",
+    "cat": "mixers",
+    "sub": "basin-mixers",
+    "brand": "ايديال ستاندرد",
+    "type": "item",
+    "name": {
+      "ar": "خلاط ايديال ستاندرد حوض حمام ترند 0545 سيلفر",
+      "en": "Ideal Standard Trend bathroom basin mixer, 0545, silver"
+    },
+    "price": 4149,
+    "old": 5060,
+    "stock": 1,
+    "active": true,
+    "images": [
+      "/uploads/products/da8d9835-5a92-43a9-b0cd-5ef8a7f16216.jpg"
+    ],
+    "tone": "#cdbfa8",
+    "createdAt": "2026-11-16T13:56:28.136Z",
+    "brandEn": "Ideal Standard"
+  },
+  {
+    "id": "p-55053f59",
+    "cat": "mixers",
+    "sub": "basin-mixers",
+    "brand": "ايديال ستاندرد",
+    "type": "item",
+    "name": {
+      "ar": "خلاط حوض عالي ايديال ستاندرد سيرابلان BC 561 AA III كروم",
+      "en": "Ideal Standard Ceraplan BC 561 AA III High Basin Mixer, Chrome"
+    },
+    "price": 7140,
+    "old": 8715,
+    "stock": 3,
+    "active": true,
+    "images": [
+      "/uploads/products/eafe48d5-7a9f-48f5-a629-066bbe7209f2.webp"
+    ],
+    "tone": "#cdbfa8",
+    "createdAt": "2026-11-16T14:01:29.916Z",
+    "brandEn": "Ideal Standard"
+  },
+  {
+    "id": "p-322b15ed",
+    "cat": "mixers",
+    "sub": "basin-mixers",
+    "brand": "ايديال ستاندرد",
+    "type": "item",
+    "name": {
+      "ar": "BC686 - خلاط حوض شجرة ايديال ستاندرد سيرافاين دي، سيلفر",
+      "en": "BC686 - Ideal Standard Ceraphine D Basin Mixer (Deck-Mounted), Silver"
+    },
+    "price": 4430,
+    "old": 5410,
+    "stock": 6,
+    "active": true,
+    "images": [
+      "/uploads/products/e58cace0-1094-460f-9265-77c96699817c.jpg"
+    ],
+    "tone": "#b7aa94",
+    "createdAt": "2026-11-16T14:04:20.263Z",
+    "brandEn": "Ideal Standard"
+  },
+  {
+    "id": "p-4ea52013",
+    "cat": "mixers",
+    "sub": "deck-mounted-kitchen-mixers",
+    "brand": "ايديال ستاندرد",
+    "brandEn": "Ideal Standard",
+    "type": "item",
+    "name": {
+      "ar": "خلاط حوض مطبخ ايديال ستاندرد سيرالوك، قنطرة عالية، كروم - BC176AA",
+      "en": "Ideal Standard Ceralook Kitchen Sink Mixer, High Spout, Chrome - BC176AA"
+    },
+    "price": 5950,
+    "old": 7260,
+    "stock": 28,
+    "active": true,
+    "images": [
+      "/uploads/products/9e5ee930-6293-4286-a43d-41fe6cb54f1a.jpg"
+    ],
+    "tone": "#a9a39a",
+    "createdAt": "2026-11-17T15:15:47.879Z"
+  },
+  {
+    "id": "p-078f2e1a",
+    "cat": "mixers",
+    "sub": "deck-mounted-kitchen-mixers",
+    "brand": "ايديال ستاندرد",
+    "brandEn": "Ideal Standard",
+    "type": "item",
+    "name": {
+      "ar": "خلاط حوض مطبخ ايديال ستاندرد سيرالوك بسماعة وخرطوم 2 نظام، كروم - BC178AA",
+      "en": "Ideal Standard Ceralook Kitchen Sink Mixer with Pull-Out Hand Shower and Hose (2-Function), Chrome - BC178AA"
+    },
+    "price": 6090,
+    "old": 7430,
+    "stock": 27,
+    "active": true,
+    "images": [
+      "/uploads/products/2446e62b-a6a5-4376-8198-2c0a17fdaf07.jpg"
+    ],
+    "tone": "#a9a39a",
+    "createdAt": "2026-11-17T15:20:42.544Z"
+  },
+  {
+    "id": "p-2fffb395",
+    "cat": "mixers",
+    "sub": "wall-mounted-kitchen-mixers",
+    "brand": "ايديال ستاندرد",
+    "brandEn": "Ideal Standard",
+    "type": "item",
+    "name": {
+      "ar": "خلاط حوض مطبخ ايديال ستاندرد يوروبا، كروم - G1015AA",
+      "en": "Ideal Standard Europa Kitchen Sink Mixer, Chrome - G1015AA"
+    },
+    "price": 2419,
+    "old": 2950,
+    "stock": 1,
+    "active": true,
+    "images": [
+      "/uploads/products/bbd7e0cb-478d-4158-b06f-4d61e9a9fa97.jpg"
+    ],
+    "tone": "#a9a39a",
+    "createdAt": "2026-11-17T15:23:48.968Z"
+  },
+  {
+    "id": "p-5c52d128",
+    "cat": "mixers",
+    "sub": "deck-mounted-kitchen-mixers",
+    "brand": "ايديال ستاندرد",
+    "brandEn": "Ideal Standard",
+    "type": "item",
+    "name": {
+      "ar": "خلاط حوض مطبخ ايديال ستاندرد يوروبا مقبض واحد ، كروم - G1019AA",
+      "en": "Ideal Standard Europa Single-Lever Kitchen Sink Mixer, Chrome - G1019AA"
+    },
+    "price": 2779,
+    "old": 3390,
+    "stock": 3,
+    "active": true,
+    "images": [
+      "/uploads/products/00d835ea-5a1a-4ffa-a83e-ae0f80aa469c.jpg"
+    ],
+    "tone": "#a9a39a",
+    "createdAt": "2026-11-17T15:26:04.548Z"
+  },
+  {
+    "id": "p-d9653227",
+    "cat": "mixers",
+    "sub": "deck-mounted-kitchen-mixers",
+    "brand": "ايديال ستاندرد",
+    "brandEn": "Ideal Standard",
+    "type": "item",
+    "name": {
+      "ar": "خلاط مطبخ ايديال ستاندرد شجرة نيو سيرافليكس BC958AA سيلفر",
+      "en": "Ideal Standard New Ceraflex kitchen mixer (deck-mounted), model BC958AA, silver"
+    },
+    "price": 4866,
+    "old": 5935,
+    "stock": 9,
+    "active": true,
+    "images": [
+      "/uploads/products/803cf04e-9ebc-40a0-a0b1-283ebf8a6929.jpg"
+    ],
+    "tone": "#a9a39a",
+    "createdAt": "2026-11-17T15:28:55.593Z"
+  },
+  {
+    "id": "p-78d4ab23",
+    "cat": "mixers",
+    "sub": "deck-mounted-kitchen-mixers",
+    "brand": "ايديال ستاندرد",
+    "brandEn": "Ideal Standard",
+    "type": "item",
+    "name": {
+      "ar": "BC951 خلاط حوض مطبخ ايديال ستريم من ايديال ستاندرد",
+      "en": "BC951 Ideal Stream kitchen sink mixer by Ideal Standard"
+    },
+    "price": 3788,
+    "old": 4620,
+    "stock": 6,
+    "active": true,
+    "images": [
+      "/uploads/products/250272e0-94c1-42d3-aa04-8202f4554909.webp"
+    ],
+    "tone": "#e4dccf",
+    "createdAt": "2026-11-17T15:32:11.199Z"
+  },
+  {
+    "id": "p-541577e8",
+    "cat": "mixers",
+    "sub": "deck-mounted-kitchen-mixers",
+    "brand": "ايديال ستاندرد",
+    "brandEn": "Ideal Standard",
+    "type": "item",
+    "name": {
+      "ar": "خلاط حوض مطبخ ايديال ستاندرد سليم لاين، كروم - B8592AA",
+      "en": "Ideal Standard Slimline Kitchen Sink Mixer, Chrome - B8592AA"
+    },
+    "price": 3526,
+    "old": 4300,
+    "stock": 11,
+    "active": true,
+    "images": [
+      "/uploads/products/b2021e13-7432-4a14-80a0-5788ccf69e7a.jpg"
+    ],
+    "tone": "#cdbfa8",
+    "createdAt": "2026-11-17T15:33:40.093Z"
+  },
+  {
+    "id": "p-785c7ae7",
+    "cat": "mixers",
+    "sub": "wall-mounted-kitchen-mixers",
+    "brand": "ايديال ستاندرد",
+    "brandEn": "Ideal Standard",
+    "type": "item",
+    "name": {
+      "ar": "خلاط حوض مطبخ حائطي ايديال ستاندرد سليم لاين، كروم - B8599AA",
+      "en": "Ideal Standard Slimline Wall-Mounted Kitchen Sink Mixer, Chrome - B8599AA"
+    },
+    "price": 3239,
+    "old": 3950,
+    "stock": 9,
+    "active": true,
+    "images": [
+      "/uploads/products/f9d00dc6-a3d8-4e5b-8033-f707844e1c09.jpg"
+    ],
+    "tone": "#a9a39a",
+    "createdAt": "2026-11-17T15:35:05.265Z"
+  },
+  {
+    "id": "p-86ab5be6",
+    "cat": "mixers",
+    "sub": "deck-mounted-kitchen-mixers",
+    "brand": "ايديال ستاندرد",
+    "brandEn": "Ideal Standard",
+    "type": "item",
+    "name": {
+      "ar": "خلاط حوض مطبخ ايديال ستاندرد سليم لاين، كروم - B0561AA",
+      "en": "Ideal Standard Slimline Kitchen Sink Mixer, Chrome - B0561AA"
+    },
+    "price": 3780,
+    "old": 4610,
+    "stock": 5,
+    "active": true,
+    "images": [
+      "/uploads/products/9af26b6c-0cf4-4cd0-ac08-03dd0145144a.jpg"
+    ],
+    "tone": "#cdbfa8",
+    "createdAt": "2026-11-17T15:36:29.488Z"
+  },
+  {
+    "id": "p-cefe25d2",
+    "cat": "mixers",
+    "sub": "bath-mixers",
+    "brand": "ايديال ستاندرد",
+    "brandEn": "Ideal Standard",
+    "type": "item",
+    "name": {
+      "ar": "خلاط بانيو إيديال ستاندرد ستريم كروم - B1487AA",
+      "en": "Ideal Standard Stream Bath Mixer - Chrome - B1487AA"
+    },
+    "price": 3575,
+    "old": 4360,
+    "stock": 66,
+    "active": true,
+    "images": [
+      "/uploads/products/a8d5dc15-bd6f-4231-aa9b-e929952d3bd9.jpg"
+    ],
+    "tone": "#a9a39a",
+    "createdAt": "2026-11-26T10:19:19.098Z"
+  },
+  {
+    "id": "p-43d3ad2b",
+    "cat": "mixers",
+    "sub": "bath-mixers",
+    "brand": "ايديال ستاندرد",
+    "brandEn": "Ideal Standard",
+    "type": "item",
+    "name": {
+      "ar": "خلاط بانيو ايديال ستاندرد سيرافيت كروم - G2200AA",
+      "en": "Ideal Standard Cerapit Bath Mixer, Chrome - G2200AA"
+    },
+    "price": 4059,
+    "old": 4950,
+    "stock": 4,
+    "active": true,
+    "images": [
+      "/uploads/products/b1bad9d2-c8b9-49e4-a068-2e204f56e515.jpg"
+    ],
+    "tone": "#b7aa94",
+    "createdAt": "2026-11-26T10:24:38.911Z"
+  },
+  {
+    "id": "p-b5394c43",
+    "cat": "mixers",
+    "sub": "bath-mixers",
+    "brand": "ايديال ستاندرد",
+    "brandEn": "Ideal Standard",
+    "type": "item",
+    "name": {
+      "ar": "خلاط بانيو ايديال ستاندرد سليم لاين كروم - B8587AA",
+      "en": "Ideal Standard Slimline Bath Mixer, Chrome - B8587AA"
+    },
+    "price": 3950,
+    "old": 4820,
+    "stock": 6,
+    "active": true,
+    "images": [
+      "/uploads/products/a251cf25-5d10-4faa-8b19-27fb7eec54ed.jpg"
+    ],
+    "tone": "#e4dccf",
+    "createdAt": "2026-11-26T10:26:43.781Z"
+  },
+  {
+    "id": "p-29d58e17",
+    "cat": "mixers",
+    "sub": "bath-mixers",
+    "brand": "ايديال ستاندرد",
+    "brandEn": "Ideal Standard",
+    "type": "item",
+    "name": {
+      "ar": "خلاط بانيو ايديال ستاندرد نيو سيرافليكس (B1721AA) BC 957AA كروم بالمحول",
+      "en": "Ideal Standard New Ceraflex Bathtub Mixer (B1721AA / BC 957AA) – Chrome, with Diverter"
+    },
+    "price": 4170,
+    "old": 5090,
+    "stock": 10,
+    "active": true,
+    "images": [
+      "/uploads/products/53b901c2-c43d-4f9b-a51d-2e72bd24b7e8.webp"
+    ],
+    "tone": "#d9cbb4",
+    "createdAt": "2026-11-26T10:38:23.445Z"
+  },
+  {
+    "id": "p-73388bfa",
+    "cat": "mixers",
+    "sub": "bath-mixers",
+    "brand": "ايديال ستاندرد",
+    "brandEn": "Ideal Standard",
+    "type": "item",
+    "name": {
+      "ar": "خلاط بانيو ايديال ستاندرد يوروستورم مقبض واحد ، كروم - B7841AA",
+      "en": "Ideal Standard Eurostorm Single-Handle Bathtub Mixer, Chrome - B7841AA"
+    },
+    "price": 5100,
+    "old": 6220,
+    "stock": 3,
+    "active": true,
+    "images": [
+      "/uploads/products/59af1cf7-e874-4ae1-80d7-b4658ebf678b.jpg"
+    ],
+    "tone": "#cdbfa8",
+    "createdAt": "2026-11-26T10:41:40.259Z"
+  },
+  {
+    "id": "p-3bee33c4",
+    "cat": "mixers",
+    "sub": "bath-mixers",
+    "brand": "ايديال ستاندرد",
+    "brandEn": "Ideal Standard",
+    "type": "item",
+    "name": {
+      "ar": "خلاط بانيو ايديال ستاندرد سيرافاين دي، كروم - BC692AA",
+      "en": "Ideal Standard Ceraphine D Bath Mixer, Chrome - BC692AA"
+    },
+    "price": 4715,
+    "old": 5750,
+    "stock": 11,
+    "active": true,
+    "images": [
+      "/uploads/products/91ed87cb-0ccc-4f3f-a64c-347b65d4859c.jpg"
+    ],
+    "tone": "#a9a39a",
+    "createdAt": "2026-11-26T10:44:20.856Z"
+  }
+]

@@ -12,6 +12,7 @@ const nodemailer = require('nodemailer');
 const CHECKOUT = require('./checkout-config');
 const PRODUCTS = require('./catalog-data'); // مؤقت لحد الـ database
 const { OAuth2Client } = require('google-auth-library');
+const compression = require('compression');
 
 const SECRET = process.env.JWT_SECRET;
 if (!SECRET || SECRET.length < 32) {
@@ -79,6 +80,7 @@ const auth = async (req, res, next) => {
 /* ---------- App ---------- */
 const app = express();
 app.disable('x-powered-by');
+app.use(compression());
 app.use(express.json({ limit: '10kb' }));
 app.use(cookieParser());
 app.use((req, res, next) => {
@@ -896,7 +898,12 @@ app.delete('/api/admin/products/:id', adminOnly, async (req, res) => {
 
 app.use('/api', (req, res) => res.status(404).json({ error: 'not_found' }));
 
-app.use(express.static(path.join(__dirname, '..', 'public')));
+const PUBLIC_DIR = path.join(__dirname, '..', 'public');
+// صور المنتجات والبانر: اسم الملف عشوائي ومبيتغيّرش، فبتتخزن في المتصفح سنة
+app.use('/uploads', express.static(path.join(PUBLIC_DIR, 'uploads'), { maxAge: '365d', immutable: true }));
+// صور الموقع (الأقسام، اللوجو...): بتتخزن أسبوع
+app.use('/assets', express.static(path.join(PUBLIC_DIR, 'assets'), { maxAge: '7d' }));
+app.use(express.static(PUBLIC_DIR));
 
 app.use((req, res) => res.status(404).sendFile(path.join(__dirname, '..', 'public', '404.html')));
 
